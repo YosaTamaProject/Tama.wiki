@@ -6,7 +6,7 @@
 
 # リンク  
 
-[原案]()  
+[原案](https://github.com/YosaTamaProject/Tama/wiki/原案)  
 [開発環境]()  
 [設計案]()  
 [コーディング規約]()  
